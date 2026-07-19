@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+sentence-transformers
+transformers
+torch
+faiss-cpu
+spacy
+tqdm
+nltk
